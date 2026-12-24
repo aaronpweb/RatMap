@@ -1,0 +1,47 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Secrets & signing
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+
+# Local map build artifacts (keep repo lightweight)
+tools/pmtiles_bin/
+tools/*.pmtiles
+*.pmtiles.tmp
+
+# Local SQLite databases
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Flutter / Android build outputs
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/local.properties
+*.apk
+*.aab
+
+# Python / FastAPI (api/)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

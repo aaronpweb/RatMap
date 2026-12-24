@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ratmap_olive">#A3B565</color>
+    <color name="ratmap_icon_bg">#8B8B54</color>
+    <color name="ratmap_surface">#F7F7F3</color>
+</resources>
